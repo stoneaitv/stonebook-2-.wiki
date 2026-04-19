@@ -12,6 +12,9 @@ Welcome to the stonebook-2- wiki!
 
 
 ***
+<img width="945" height="1340" alt="image" src="https://github.com/user-attachments/assets/aeacc0ce-57b3-4458-9c1d-db03f99153fa" />
+
+***
 
 
 <img width="1294" height="882" alt="image" src="https://github.com/user-attachments/assets/e75d7af8-f7f7-4bbb-8c08-a1d9845d74f3" />
